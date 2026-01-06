@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Feedback Form</title>
+</head>
+<body>
+
+  <h1>Website Feedback Form</h1>
+
+  <form>
+
+    <fieldset>
+      <legend>User Information</legend>
+
+      <label for="fullname">Full Name:</label><br>
+      <input type="text" id="fullname" name="fullname"
+             placeholder="Enter your full name"
+             required minlength="3"><br><br>
+
+      <label for="email">Email Address:</label><br>
+      <input type="email" id="email" name="email"
+             placeholder="example@email.com"
+             required><br><br>
+
+      <label for="password">Password:</label><br>
+      <input type="password" id="password" name="password"
+             required minlength="6"><br><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Feedback Details</legend>
+
+      <label for="category">Feedback Category:</label><br>
+      <select id="category" name="category" required>
+        <option value="">-- Select One --</option>
+        <option value="bug">Bug Report</option>
+        <option value="suggestion" selected>Suggestion</option>
+        <option value="complaint">Complaint</option>
+      </select><br><br>
+
+      <p>Preferred Contact Method:</p>
+      <input type="radio" id="contactEmail" name="contact" value="email" checked>
+      <label for="contactEmail">Email</label><br>
+
+      <input type="radio" id="contactPhone" name="contact" value="phone">
+      <label for="contactPhone">Phone</label><br><br>
+
+      <p>Additional Features of Interest:</p>
+      <input type="checkbox" id="design" name="features" value="design" checked>
+      <label for="design">Better Design</label><br>
+
+      <input type="checkbox" id="speed" name="features" value="speed">
+      <label for="speed">Faster Speed</label><br>
+
+      <input type="checkbox" id="support" name="features" value="support">
+      <label for="support">Customer Support</label><br><br>
+
+      <label for="comments">Comments:</label><br>
+      <textarea id="comments" name="comments"
+                placeholder="Write your feedback here..."
+                rows="4" cols="40"
+                maxlength="200"></textarea>
+    </fieldset>
+
+    <br>
+    <button type="submit">Submit Feedback</button>
+
+  </form>
+
+</body>
+</html>
